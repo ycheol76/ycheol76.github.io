@@ -15,6 +15,7 @@
 * [7주차 - HashiCorp Vault](https://github.com/ycheol76/ycheol76.github.io/blob/main/7%EC%A3%BC%EC%B0%A8%20%E2%80%93%20HashiCorp%20Vault.md)
 * [8주차-1 Hashicorp Vault/VSO on K8S](https://github.com/ycheol76/ycheol76.github.io/blob/main/8%EC%A3%BC%EC%B0%A8-1%20HashiCorp%20Vault%20with%20VSO%20on%20Kubernetes.md)
 * [8주차-2 Vault Production](https://github.com/ycheol76/ycheol76.github.io/blob/main/8%EC%A3%BC%EC%B0%A8-2%20%20Vault%20Production.md)
+* [9주차 - Kubernetes 운영 모니터링 도구 개발](https://github.com/ycheol76/ycheol76.github.io/blob/main/9%EC%A3%BC%EC%B0%A8%20-%20Kubernetes%20%EC%9A%B4%EC%98%81%20%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81%20%EB%8F%84%EA%B5%AC%20%EA%B0%9C%EB%B0%9C.md)
 
 ---
 ![책1.png](https://github.com/ycheol76/ycheol76.github.io/blob/main/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202025-10-19%2008-09-28.png)
